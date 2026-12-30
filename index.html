@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>.the doi workshop.</title>
+<meta name="description" content="The personal site of Metz Laurito-Embile.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' fill='%23cba6f7'%3E%3Ccircle cx='9' cy='9' r='6'/%3E%3Ccircle cx='23' cy='9' r='6'/%3E%3Ccircle cx='9' cy='23' r='6'/%3E%3Ccircle cx='23' cy='23' r='6'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #1e1e2e;
+    --card: #181825;
+    --line: #9399b2;
+    --muted: #9399b2;
+    --text: #cdd6f4;
+    --mauve: #cba6f7;
+    --blue: #89b4fa;
+    --peach: #fab387;
+    --yellow: #f9e2af;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    padding: 21px;
+    background: var(--bg);
+    color: var(--text);
+    font: 400 16px/1.4 "JetBrains Mono", monospace;
+  }
+
+  a { color: inherit; text-decoration: none; }
+  a:hover, a:focus-visible { color: var(--mauve); }
+  a:focus-visible { outline: 2px solid var(--mauve); outline-offset: 4px; }
+
+  .card {
+    width: 100%;
+    max-width: 675px;
+    padding: 40px 50px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+  }
+
+  /* Header */
+  header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    padding-bottom: 24px;
+    border-bottom: 2px solid var(--line);
+    color: var(--mauve);
+  }
+
+  .logo { flex: none; width: 72px; height: 66px; fill: currentColor; }
+
+  h1 {
+    font-size: clamp(20px, 6.4vw, 44px);
+    font-weight: 500;
+    line-height: 1.2;
+    white-space: nowrap;
+  }
+
+  /* Sections */
+  section { padding: 18px 0; border-bottom: 1px solid var(--line); }
+
+  h2 {
+    margin-bottom: 16px;
+    color: var(--muted);
+    font-size: 14px;
+    font-weight: 400;
+    letter-spacing: 0.05em;
+  }
+
+  /* About */
+  .about {
+    display: grid;
+    grid-template-columns: 126px 1fr;
+    row-gap: 10px;
+  }
+  .about dt { color: var(--muted); }
+  .name { color: var(--blue); }
+  .place { color: var(--peach); }
+  .flag { width: 18px; height: 18px; margin-right: 8px; vertical-align: -3px; }
+  .likes { display: flex; flex-wrap: wrap; gap: 4px 14px; list-style: none; }
+
+  /* Projects */
+  .projects { list-style: none; }
+  .projects li + li { margin-top: 8px; }
+  .status { color: var(--yellow); font-size: 13px; }
+  .more { display: inline-block; margin-top: 12px; color: var(--muted); font-size: 14px; }
+
+  /* Links */
+  .links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 20px 12px;
+    padding: 0 20px 10px 4px;
+    list-style: none;
+  }
+  .links a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    color: var(--muted);
+    font-size: 13px;
+  }
+  .links a:hover, .links a:focus-visible { color: var(--mauve); }
+
+  .icon {
+    width: 30px;
+    height: 30px;
+    background: currentColor;
+    -webkit-mask: var(--icon) center / contain no-repeat;
+    mask: var(--icon) center / contain no-repeat;
+  }
+
+  @media (max-width: 600px) {
+    .card { padding: 28px 22px; }
+    header { justify-content: flex-start; gap: 14px; }
+    .logo { width: 44px; height: 40px; }
+    .about { grid-template-columns: 1fr; row-gap: 2px; }
+    .about dd { margin-bottom: 10px; }
+    .links { justify-content: flex-start; gap: 20px 24px; padding-right: 4px; }
+  }
+
+  @media (max-width: 380px) {
+    h1 { font-size: 5.2vw; }
+    .logo { width: 33px; height: 30px; }
+  }
+</style>
+</head>
+<body>
+<main class="card">
+
+  <header>
+    <svg class="logo" viewBox="0 0 72 66" aria-hidden="true">
+      <defs>
+        <g id="row">
+          <circle cx="6" cy="6" r="6"/>
+          <circle cx="26" cy="6" r="6"/>
+          <circle cx="46" cy="6" r="6"/>
+          <circle cx="66" cy="6" r="6"/>
+        </g>
+      </defs>
+      <use href="#row"/>
+      <use href="#row" y="18"/>
+      <use href="#row" y="36"/>
+      <use href="#row" y="54"/>
+    </svg>
+    <h1>.the doi workshop.</h1>
+  </header>
+
+  <section aria-label="About">
+    <dl class="about">
+      <dt>i'm</dt>
+      <dd class="name">metz laurito-embile</dd>
+
+      <dt>located at</dt>
+      <dd class="place"><img class="flag" src="https://api.iconify.design/twemoji/flag-philippines.svg" alt="">manila, ph</dd>
+
+      <dt>i like</dt>
+      <dd>
+        <ul class="likes">
+          <li>💻 software engg</li>
+          <li>🏃 running</li>
+          <li>🏊 swimming</li>
+        </ul>
+      </dd>
+    </dl>
+  </section>
+
+  <section>
+    <h2>projects</h2>
+    <ul class="projects">
+      <li><a href="https://sobie.thedoiworkshop.com">sobie</a> <span class="status">[in progress]</span></li>
+    </ul>
+    <a class="more" href="https://github.com/doilie?tab=repositories">→ see all projects</a>
+  </section>
+
+  <section>
+    <h2>links</h2>
+    <ul class="links">
+      <li><a href="https://github.com/doilie"><span class="icon" style="--icon:url(https://api.iconify.design/mdi/github.svg)"></span>github</a></li>
+      <li><a href="https://www.linkedin.com/in/metzlaurito/"><span class="icon" style="--icon:url(https://api.iconify.design/mdi/linkedin.svg)"></span>linkedin</a></li>
+      <li><a href="https://instagram.com/doilie0206"><span class="icon" style="--icon:url(https://api.iconify.design/mdi/instagram.svg)"></span>instagram</a></li>
+      <li><a href="https://facebook.com/metz.laurito"><span class="icon" style="--icon:url(https://api.iconify.design/mdi/facebook.svg)"></span>facebook</a></li>
+    </ul>
+  </section>
+
+</main>
+</body>
+</html>
