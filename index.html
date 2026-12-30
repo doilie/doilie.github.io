@@ -93,29 +93,21 @@
   /* Projects */
   .projects { list-style: none; }
   .projects li + li { margin-top: 8px; }
+  .project-logo { width: 26px; height: 26px; margin-right: 10px; vertical-align: -7px; }
   .status { color: var(--yellow); font-size: 13px; }
   .more { display: inline-block; margin-top: 12px; color: var(--muted); font-size: 14px; }
 
   /* Links */
   .links {
     display: flex;
-    flex-wrap: wrap;
     justify-content: space-between;
-    gap: 20px 12px;
-    padding: 0 20px 10px 4px;
     list-style: none;
   }
-  .links a {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 6px;
-    color: var(--muted);
-    font-size: 13px;
-  }
+  .links a { display: block; padding: 7px 0; color: var(--muted); }
   .links a:hover, .links a:focus-visible { color: var(--mauve); }
 
   .icon {
+    display: block;
     width: 30px;
     height: 30px;
     background: currentColor;
@@ -131,13 +123,6 @@
     .logo { width: 40px; height: 37px; }
     h1 { font-size: min(44px, calc((100vw - 120px) / 10.9)); }
     .more { padding: 8px 0; margin-top: 6px; }
-    .links {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 12px 0;
-      padding: 0 0 6px;
-    }
-    .links a { padding: 6px 0; font-size: 12px; }
   }
 
   /* Phones */
@@ -147,10 +132,6 @@
     .about dd { margin-bottom: 12px; }
     .about dd:last-child { margin-bottom: 0; }
     .likes { flex-direction: column; }
-  }
-
-  @media (max-width: 340px) {
-    .links a { font-size: 11px; }
   }
 </style>
 </head>
@@ -189,6 +170,7 @@
           <li>💻 software engg</li>
           <li>🏃 running</li>
           <li>🏊 swimming</li>
+          <li>💰 personal accounting</li>
         </ul>
       </dd>
     </dl>
@@ -197,7 +179,7 @@
   <section>
     <h2>projects</h2>
     <ul class="projects">
-      <li><a href="https://sobie.thedoiworkshop.com">sobie</a> <span class="status">[in progress]</span></li>
+      <li><a href="https://sobie.thedoiworkshop.com"><svg class="project-logo" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="10" fill="#f2b544"/><path d="M9 12h16v11H9z M9 12l8 6 8-6" fill="none" stroke="#1b1b1f" stroke-width="2" stroke-linejoin="round"/></svg>sobie</a> <span class="status">[in progress]</span></li>
     </ul>
     <a class="more" href="https://github.com/doilie?tab=repositories">→ see all projects</a>
   </section>
@@ -205,13 +187,13 @@
   <section>
     <h2>links</h2>
     <ul class="links">
-      <li><a href="https://thedoiworkshop.wordpress.com"><span class="icon" style="--icon:url(https://api.iconify.design/mdi/wordpress.svg)"></span>wordpress</a></li>
-      <li><a href="https://github.com/doilie"><span class="icon" style="--icon:url(https://api.iconify.design/mdi/github.svg)"></span>github</a></li>
-      <li><a href="https://www.linkedin.com/in/metzlaurito/"><span class="icon" style="--icon:url(https://api.iconify.design/mdi/linkedin.svg)"></span>linkedin</a></li>
-      <li><a href="https://instagram.com/doilie0206"><span class="icon" style="--icon:url(https://api.iconify.design/mdi/instagram.svg)"></span>instagram</a></li>
-      <li><a href="https://facebook.com/metz.laurito"><span class="icon" style="--icon:url(https://api.iconify.design/mdi/facebook.svg)"></span>facebook</a></li>
-      <li><a href="https://www.strava.com/athletes/doilie"><span class="icon" style="--icon:url(https://api.iconify.design/mdi/strava.svg)"></span>strava</a></li>
-      <li><a href="mailto:metz.embile@gmail.com"><span class="icon" style="--icon:url(https://api.iconify.design/mdi/email.svg)"></span>email</a></li>
+      <li><a href="https://thedoiworkshop.wordpress.com" aria-label="wordpress" title="wordpress"><span class="icon" style="--icon:url(https://api.iconify.design/mdi/wordpress.svg)"></span></a></li>
+      <li><a href="https://github.com/doilie" aria-label="github" title="github"><span class="icon" style="--icon:url(https://api.iconify.design/mdi/github.svg)"></span></a></li>
+      <li><a href="https://www.linkedin.com/in/metzlaurito/" aria-label="linkedin" title="linkedin"><span class="icon" style="--icon:url(https://api.iconify.design/mdi/linkedin.svg)"></span></a></li>
+      <li><a href="https://instagram.com/doilie0206" aria-label="instagram" title="instagram"><span class="icon" style="--icon:url(https://api.iconify.design/mdi/instagram.svg)"></span></a></li>
+      <li><a href="https://facebook.com/metz.laurito" aria-label="facebook" title="facebook"><span class="icon" style="--icon:url(https://api.iconify.design/mdi/facebook.svg)"></span></a></li>
+      <li><a href="https://www.strava.com/athletes/doilie" aria-label="strava" title="strava"><span class="icon" style="--icon:url(https://api.iconify.design/mdi/strava.svg)"></span></a></li>
+      <li><a href="mailto:metz.embile@gmail.com" aria-label="email" title="email"><span class="icon" style="--icon:url(https://api.iconify.design/mdi/email.svg)"></span></a></li>
     </ul>
   </section>
 
