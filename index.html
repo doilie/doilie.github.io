@@ -92,8 +92,11 @@
 
   /* Projects */
   .projects { list-style: none; }
-  .projects li + li { margin-top: 8px; }
-  .project-logo { width: 26px; height: 26px; margin-right: 10px; vertical-align: -7px; }
+  .projects li { position: relative; display: flex; align-items: flex-start; gap: 12px; }
+  .projects li + li { margin-top: 14px; }
+  .projects a::after { content: ""; position: absolute; inset: 0; }
+  .projects p { margin-top: 2px; color: var(--muted); font-size: 14px; }
+  .project-logo { flex: none; width: 40px; height: 40px; margin-top: 2px; }
   .status { color: var(--yellow); font-size: 13px; }
   .more { display: inline-block; margin-top: 12px; color: var(--muted); font-size: 14px; }
 
@@ -177,7 +180,13 @@
   <section>
     <h2>projects</h2>
     <ul class="projects">
-      <li><a href="https://sobie.thedoiworkshop.com"><svg class="project-logo" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="10" fill="#f2b544"/><path d="M9 12h16v11H9z M9 12l8 6 8-6" fill="none" stroke="#1b1b1f" stroke-width="2" stroke-linejoin="round"/></svg>sobie</a> <span class="status">[in progress]</span></li>
+      <li>
+        <svg class="project-logo" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="10" fill="#f2b544"/><path d="M9 12h16v11H9z M9 12l8 6 8-6" fill="none" stroke="#1b1b1f" stroke-width="2" stroke-linejoin="round"/></svg>
+        <div>
+          <a href="https://sobie.thedoiworkshop.com">sobie</a> <span class="status">[in progress]</span>
+          <p>a budgeting app with an envelope for every peso</p>
+        </div>
+      </li>
     </ul>
     <a class="more" href="https://github.com/doilie?tab=repositories">→ see all projects</a>
   </section>
