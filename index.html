@@ -61,7 +61,7 @@
   .logo { flex: none; width: 72px; height: 66px; fill: currentColor; }
 
   h1 {
-    font-size: clamp(20px, 6.4vw, 44px);
+    font-size: min(44px, calc((100vw - 242px) / 10.9));
     font-weight: 500;
     line-height: 1.2;
     white-space: nowrap;
@@ -123,18 +123,34 @@
     mask: var(--icon) center / contain no-repeat;
   }
 
-  @media (max-width: 600px) {
-    .card { padding: 28px 22px; }
-    header { justify-content: flex-start; gap: 14px; }
-    .logo { width: 44px; height: 40px; }
-    .about { grid-template-columns: 1fr; row-gap: 2px; }
-    .about dd { margin-bottom: 10px; }
-    .links { justify-content: flex-start; gap: 20px 24px; padding-right: 4px; }
+  /* Tablets and phones */
+  @media (max-width: 700px) {
+    body { padding: 12px; }
+    .card { padding: 28px 20px; }
+    header { gap: 12px; padding-bottom: 20px; }
+    .logo { width: 40px; height: 37px; }
+    h1 { font-size: min(44px, calc((100vw - 120px) / 10.9)); }
+    .more { padding: 8px 0; margin-top: 6px; }
+    .links {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px 0;
+      padding: 0 0 6px;
+    }
+    .links a { padding: 6px 0; font-size: 12px; }
   }
 
-  @media (max-width: 380px) {
-    h1 { font-size: 5.2vw; }
-    .logo { width: 33px; height: 30px; }
+  /* Phones */
+  @media (max-width: 480px) {
+    .about { grid-template-columns: 1fr; row-gap: 2px; }
+    .about dt { font-size: 14px; }
+    .about dd { margin-bottom: 12px; }
+    .about dd:last-child { margin-bottom: 0; }
+    .likes { flex-direction: column; }
+  }
+
+  @media (max-width: 340px) {
+    .links a { font-size: 11px; }
   }
 </style>
 </head>
