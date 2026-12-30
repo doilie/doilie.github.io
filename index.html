@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>.the doi workshop.</title>
 <meta name="description" content="The personal site of Metz Laurito-Embile.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' fill='%23cba6f7'%3E%3Ccircle cx='9' cy='9' r='6'/%3E%3Ccircle cx='23' cy='9' r='6'/%3E%3Ccircle cx='9' cy='23' r='6'/%3E%3Ccircle cx='23' cy='23' r='6'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M20 20v-7a7 7 0 0 1 7-7h10a7 7 0 0 1 7 7v7' fill='none' stroke='%23cba6f7' stroke-width='8'/%3E%3Crect x='0' y='17' width='64' height='46' rx='12' fill='%23cba6f7'/%3E%3Cg fill='%23181825'%3E%3Ccircle cx='13' cy='35' r='6'/%3E%3Ccircle cx='51' cy='35' r='6'/%3E%3C/g%3E%3Cpath d='M20 46a6 6 0 0 0 12 0a6 6 0 0 0 12 0' fill='none' stroke='%23181825' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -58,7 +58,7 @@
     color: var(--mauve);
   }
 
-  .logo { flex: none; width: 72px; height: 66px; fill: currentColor; }
+  .logo { flex: none; width: 72px; height: 68px; fill: currentColor; }
 
   h1 {
     font-size: min(44px, calc((100vw - 242px) / 10.9));
@@ -120,7 +120,7 @@
     body { padding: 12px; }
     .card { padding: 28px 20px; }
     header { gap: 12px; padding-bottom: 20px; }
-    .logo { width: 40px; height: 37px; }
+    .logo { width: 40px; height: 38px; }
     h1 { font-size: min(44px, calc((100vw - 120px) / 10.9)); }
     .more { padding: 8px 0; margin-top: 6px; }
   }
@@ -142,19 +142,14 @@
 <main class="card">
 
   <header>
-    <svg class="logo" viewBox="0 0 72 66" aria-hidden="true">
-      <defs>
-        <g id="row">
-          <circle cx="6" cy="6" r="6"/>
-          <circle cx="26" cy="6" r="6"/>
-          <circle cx="46" cy="6" r="6"/>
-          <circle cx="66" cy="6" r="6"/>
-        </g>
-      </defs>
-      <use href="#row"/>
-      <use href="#row" y="18"/>
-      <use href="#row" y="36"/>
-      <use href="#row" y="54"/>
+    <svg class="logo" viewBox="3 4 58 55" aria-hidden="true">
+      <path d="M21 20v-7a6 6 0 0 1 6-6h10a6 6 0 0 1 6 6v7" fill="none" stroke="currentColor" stroke-width="6"/>
+      <rect x="3" y="19" width="58" height="40" rx="11"/>
+      <g fill="var(--card)">
+        <circle cx="15" cy="36.5" r="4.1"/>
+        <circle cx="49" cy="36.5" r="4.1"/>
+      </g>
+      <path d="M22.6 42a4.7 4.7 0 0 0 9.4 0a4.7 4.7 0 0 0 9.4 0" fill="none" stroke="var(--card)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
     </svg>
     <h1>.the doi workshop.</h1>
   </header>
