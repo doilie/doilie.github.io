@@ -81,14 +81,14 @@
   /* About */
   .about {
     display: grid;
-    grid-template-columns: 126px 1fr;
+    grid-template-columns: 116px 1fr;
     row-gap: 10px;
   }
   .about dt { color: var(--muted); }
   .name { color: var(--blue); }
   .place { color: var(--peach); }
   .flag { width: 18px; height: 18px; margin-right: 8px; vertical-align: -3px; }
-  .likes { display: flex; flex-wrap: wrap; gap: 4px 14px; list-style: none; }
+  .likes { display: grid; grid-template-columns: repeat(2, max-content); gap: 4px 14px; list-style: none; }
 
   /* Projects */
   .projects { list-style: none; }
@@ -116,7 +116,7 @@
   }
 
   /* Tablets and phones */
-  @media (max-width: 700px) {
+  @media (max-width: 715px) {
     body { padding: 12px; }
     .card { padding: 28px 20px; }
     header { gap: 12px; padding-bottom: 20px; }
@@ -125,13 +125,16 @@
     .more { padding: 8px 0; margin-top: 6px; }
   }
 
+  @media (max-width: 640px) {
+    .likes { grid-template-columns: 1fr; }
+  }
+
   /* Phones */
   @media (max-width: 480px) {
     .about { grid-template-columns: 1fr; row-gap: 2px; }
     .about dt { font-size: 14px; }
     .about dd { margin-bottom: 12px; }
     .about dd:last-child { margin-bottom: 0; }
-    .likes { flex-direction: column; }
   }
 </style>
 </head>
@@ -167,10 +170,10 @@
       <dt>i like</dt>
       <dd>
         <ul class="likes">
-          <li>💻 software engg</li>
+          <li>💻 software engineering</li>
+          <li>💰 personal accounting</li>
           <li>🏃 running</li>
           <li>🏊 swimming</li>
-          <li>💰 personal accounting</li>
         </ul>
       </dd>
     </dl>
